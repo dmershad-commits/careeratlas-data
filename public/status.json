@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T08:45:42.394629+00:00",
-  "jobs": 79718,
+  "generated_at": "2026-11-29T10:04:01.028002+00:00",
+  "jobs": 79790,
   "successful_sources": 34,
   "total_sources": 35,
   "partial_sources": [
@@ -9,7 +9,7 @@
   "failed_sources": [
     "unicef"
   ],
-  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/46243700292",
+  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/46250003519",
   "quality": {
     "links_checked_this_run": 300,
     "confirmed_broken": 0,
