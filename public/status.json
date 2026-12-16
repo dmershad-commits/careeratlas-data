@@ -1,21 +1,18 @@
 {
-  "generated_at": "2026-12-16T12:27:03.570763+00:00",
-  "jobs": 101463,
-  "successful_sources": 30,
+  "generated_at": "2026-12-16T13:22:00.844695+00:00",
+  "jobs": 101868,
+  "successful_sources": 31,
   "total_sources": 35,
   "partial_sources": [
-    "bosch",
-    "ubisoft",
     "sweden-jobsearch"
   ],
   "failed_sources": [
     "unicef",
-    "ny-state",
     "hmgroup",
     "unhcr",
     "wfp"
   ],
-  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/49794838653",
+  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/49805456096",
   "quality": {
     "links_checked_this_run": 300,
     "confirmed_broken": 0,
