@@ -1,6 +1,6 @@
 {
   "event": "schedule",
-  "cron": "11 * * * *",
-  "generated_at": "2026-12-19T14:07:55.024084+00:00",
-  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/50496418647"
+  "cron": "0 2,14 * * *",
+  "generated_at": "2026-12-19T18:14:26.589096+00:00",
+  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/50521692904"
 }
