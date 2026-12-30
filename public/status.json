@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T16:04:46.339657+00:00",
-  "jobs": 117833,
+  "generated_at": "2026-12-30T20:41:23.322676+00:00",
+  "jobs": 118023,
   "successful_sources": 32,
   "total_sources": 35,
   "partial_sources": [
@@ -11,11 +11,11 @@
     "unhcr",
     "wfp"
   ],
-  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/52786451102",
+  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/52834991033",
   "quality": {
     "links_checked_this_run": 300,
     "confirmed_broken": 0,
-    "expired": 30574,
+    "expired": 30585,
     "scope": "Rotating 300 supported official links per run; 403,429,redirects and timeouts remain unknown."
   }
 }
