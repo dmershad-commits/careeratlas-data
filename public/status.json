@@ -1,20 +1,21 @@
 {
-  "generated_at": "2027-01-01T21:16:52.353302+00:00",
-  "jobs": 118705,
-  "successful_sources": 31,
+  "generated_at": "2027-01-02T03:27:32.647669+00:00",
+  "jobs": 118744,
+  "successful_sources": 32,
   "total_sources": 35,
-  "partial_sources": [],
+  "partial_sources": [
+    "sweden-jobsearch"
+  ],
   "failed_sources": [
     "unicef",
-    "sweden-jobsearch",
     "unhcr",
     "wfp"
   ],
-  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/53200334223",
+  "run_url": "https://github.com/dmershad-commits/careeratlas-data/actions/runs/53241502041",
   "quality": {
     "links_checked_this_run": 300,
     "confirmed_broken": 0,
-    "expired": 32619,
+    "expired": 32960,
     "scope": "Rotating 300 supported official links per run; 403,429,redirects and timeouts remain unknown."
   }
 }
